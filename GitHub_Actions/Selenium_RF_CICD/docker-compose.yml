@@ -1,0 +1,9 @@
+services:
+  test-runner:
+    build: .
+    image: greenkart-tests
+    environment:
+      - BASE_URL=${BASE_URL:-https://rahulshettyacademy.com/seleniumPractise/#/}
+      - BROWSER=${BROWSER:-chrome}
+    volumes:
+      - .:/app

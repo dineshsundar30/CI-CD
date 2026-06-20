@@ -1,0 +1,30 @@
+# Robot Framework Results
+results/
+pabot_results/
+browser/
+*.xml
+*.html
+*.png
+
+# Pabot cache
+.pabotsuitenames
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
