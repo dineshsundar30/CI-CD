@@ -1,0 +1,6 @@
+Installation 
+
+clean up your old jenkins
+install sutiable java version 
+cd Downloads   --> java -jar downloaded_file_name.war  --httpPort=9090
+
