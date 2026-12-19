@@ -3,4 +3,5 @@ Installation
 clean up your old jenkins
 install sutiable java version 
 cd Downloads   --> java -jar downloaded_file_name.war  --httpPort=9090
+if your newly going to setup means it will display one password in terminla use that and register in localhost:9090
 
